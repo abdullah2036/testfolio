@@ -58,7 +58,7 @@ const en: Content = {
     eyebrow: "Selected work",
     title: "Software people",
     accent: "actually use",
-    body: "A timeline of shipped work, led by a NASA Space Apps wildfire platform and a production system with verified load-test results",
+    body: "A timeline of shipped work, led by a wildfire platform that placed 3rd at NASA Space Apps Jeddah and a production system with verified load-test results",
     featuredBadge: "Case study",
     caseStudy: "Featured case study",
     allWork: { label: "View all my work", handle: `@${GITHUB_HANDLE}`, href: SOCIAL.githubRepos },
@@ -67,7 +67,7 @@ const en: Content = {
         id: "fireguardian",
         label: "01 · Satellite data platform",
         featured: true,
-        badge: "NASA Space Apps 2026",
+        badge: "3rd place · NASA Space Apps Jeddah",
         title: "Fire Guardian",
         description:
           "Live wildfire monitoring for Saudi Arabia from NASA satellites. It joins 25 years of MODIS and VIIRS fire data into one consistent record, then tells real fires apart from gas flares and factories, live on a map",
@@ -91,7 +91,7 @@ const en: Content = {
           "NASA has watched fires from space with MODIS since 2000 and with the sharper VIIRS since 2012. Over Saudi Arabia the two disagree badly: VIIRS records 9.4 times more hotspots, because most burning here is small farm and waste fires that MODIS's 1 km pixels miss. Splice the two records together and every long-term trend breaks, just as MODIS reaches the end of its mission",
           "There's a second problem: most hotspots over the Kingdom aren't fires. Gas flares, refineries, power plants and factories are hot too, and in our test period 57% of detections were industrial or offshore heat. Treat every hotspot as a fire and any map or forecast built on top of it is wrong",
           "Fire Guardian solves both. A Python pipeline cleans 629,262 detections, clips them to the real borders, masks flares and industrial heat in layers, and learns a VIIRS-to-MODIS ratio for each region and calendar month. The result is one fire record from 2001 to today that stays valid after MODIS ends. Live, an API classifies every new NASA detection as vegetation fire, industrial heat or unclear, and the app shows the evidence behind each one",
-          "Built with Team NovaShift for the 2026 NASA Space Apps Challenge, on the challenge Harmonization of MODIS and VIIRS Hot Spots",
+          "Built with Team NovaShift for the 2026 NASA Space Apps Challenge, on the challenge Harmonization of MODIS and VIIRS Hot Spots. It won 3rd place at the Jeddah local event",
         ],
         highlights: [
           "A harmonized record with 13.1% leave-one-year-out error, where splicing raw VIIRS onto MODIS gives 878%",
@@ -242,7 +242,7 @@ const en: Content = {
             id: "nasa-space-apps",
             issuer: "NASA Space Apps Challenge",
             title: "Galactic Problem Solver",
-            kind: "Global hackathon · Team NovaShift",
+            kind: "Global hackathon · 3rd place in Jeddah · Team NovaShift",
             issued: "November 14–15, 2026",
             links: [
               { label: "See Fire Guardian", href: "#p-fireguardian" },
@@ -250,7 +250,7 @@ const en: Content = {
             ],
             image: { ...IMAGES.nasa, alt: "NASA Space Apps Challenge 2026 Galactic Problem Solver certificate" },
             about:
-              "Awarded for taking part in the 2026 NASA Space Apps Challenge, NASA's global hackathon. Our team, NovaShift, took on the challenge Harmonization of MODIS and VIIRS Hot Spots and built Fire Guardian: live wildfire monitoring for Saudi Arabia that merges both satellites' fire records and tells real fires apart from industrial heat",
+              "Awarded for taking part in the 2026 NASA Space Apps Challenge, NASA's global hackathon. Our team, NovaShift, took on the challenge Harmonization of MODIS and VIIRS Hot Spots and built Fire Guardian: live wildfire monitoring for Saudi Arabia that merges both satellites' fire records and tells real fires apart from industrial heat. It won 3rd place at the Jeddah local event",
           },
           {
             id: "miyahthon",
